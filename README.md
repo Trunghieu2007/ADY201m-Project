@@ -38,8 +38,7 @@ ADY201m-Project-Completed/
 ├── README.md
 ├── requirements.txt
 ├── ProfessorRequirement.txt
-├── ADY201m_Final_Report.ipynb          # Full project report (Jupyter Notebook)
-├── ADY201m_Final_Report.html           # Rendered HTML report
+├── Final_Project_Report_ADY201m.ipynb  # Full project report (Jupyter Notebook)
 │
 ├── Phase 1 - Data Collection/
 │   ├── crawl_vnexpress.py              # RSS crawler for 16 VnExpress categories
@@ -51,18 +50,18 @@ ADY201m-Project-Completed/
 │   ├── data_quality_report.json        # Quality metrics summary
 │   └── data_cleaning_log.txt           # Rejection log for removed records
 │
-├── Phase 3 - Exploratory Data Analysis/
+├── Phase 3 - SQL Analysis/
+│   ├── run_sql_analysis.py             # Creates DB, loads data, runs queries
+│   ├── SQLschema.sql                   # DDL: database & table creation
+│   └── DemoTruyVan.sql                 # Sample analytical T-SQL queries
+│
+├── Phase 4 - Exploratory Data Analysis/
 │   ├── run_eda.py                      # Generates 5 EDA charts
 │   ├── bieu_do_1_chuyen_muc.png        # Articles per category
 │   ├── bieu_do_2_phan_bo_gio.png       # Publishing hour distribution
 │   ├── bieu_do_3_phan_bo_tu.png        # Word count distribution
 │   ├── bieu_do_4_do_dai_chuyen_muc.png # Avg. word count by category
 │   └── bieu_do_5_top_tac_gia.png       # Top 10 authors
-│
-├── Phase 4 - SQL Analysis/
-│   ├── run_sql_analysis.py             # Creates DB, loads data, runs queries
-│   ├── SQLschema.sql                   # DDL: database & table creation
-│   └── DemoTruyVan.sql                 # 6 sample analytical T-SQL queries
 │
 ├── Phase 5 - Classification Modeling/
 │   ├── train_classifier.py             # Trains & evaluates 4 classifiers
@@ -112,11 +111,11 @@ python "Phase 1 - Data Collection/crawl_vnexpress.py"
 # Phase 2 — Clean, validate & deduplicate
 python "Phase 2 - Data Preprocessing & Quality/clean_and_validate.py"
 
-# Phase 3 — Generate EDA visualizations (outputs 5 PNG charts)
-python "Phase 3 - Exploratory Data Analysis/run_eda.py"
+# Phase 3 — Create SQL Server DB and run analytical queries
+python "Phase 3 - SQL Analysis/run_sql_analysis.py"
 
-# Phase 4 — Create SQL Server DB and run analytical queries
-python "Phase 4 - SQL Analysis/run_sql_analysis.py"
+# Phase 4 — Generate EDA visualizations (outputs 5 PNG charts)
+python "Phase 4 - Exploratory Data Analysis/run_eda.py"
 
 # Phase 5 — Train & evaluate text classifiers
 python "Phase 5 - Classification Modeling/train_classifier.py"
