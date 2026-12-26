@@ -216,7 +216,7 @@ This project was developed as coursework for **ADY201m — Applied Data Science*
 
 ---
 
-## 🔮 Future Work
+##  Future Work
 
 - Extend the crawling window beyond 7 days for larger, more representative datasets
 - Experiment with deep learning architectures and Vietnamese language models (e.g., PhởBERT) for classification
