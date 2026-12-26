@@ -1,4 +1,4 @@
-# 📰 VnExpress News Data Science Project (ADY201m)
+#  VnExpress News Data Science Project (ADY201m)
 
 > End-to-end data science project — from web crawling Vietnamese news articles to classification & regression modeling.
 
@@ -6,7 +6,7 @@ A complete Applied Data Science (ADY201m) course project at **FPT University**. 
 
 ---
 
-## 👥 Team Members
+##  Team Members
 
 | # | Name | Role | Responsibilities |
 |:-:|:-----|:-----|:-----------------|
@@ -16,7 +16,7 @@ A complete Applied Data Science (ADY201m) course project at **FPT University**. 
 
 ---
 
-## 🏗️ Project Overview
+##  Project Overview
 
 **Subject:** News articles from 16 major VnExpress categories, collected over a rolling 7-day window via RSS feeds.
 
@@ -31,7 +31,7 @@ A complete Applied Data Science (ADY201m) course project at **FPT University**. 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ADY201m-Project-Completed/
@@ -82,7 +82,7 @@ ADY201m-Project-Completed/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -126,7 +126,7 @@ python "Phase 6 - Regression Modeling/train_regression.py"
 
 ---
 
-## 📊 Results
+##  Results
 
 ### Data Quality
 
@@ -165,7 +165,7 @@ Target: `word_count`. Features: publication metadata only (title length, descrip
 
 ---
 
-## 🗄️ Database Schema
+##  Database Schema
 
 The project uses a single normalized table `dbo.VnExpress_Articles` (16 columns) on **Microsoft SQL Server** (`localhost\SQLEXPRESS`, database `ADY201m`).
 
@@ -197,7 +197,7 @@ The project uses a single normalized table `dbo.VnExpress_Articles` (16 columns)
 
 ---
 
-## 🔧 Tech Stack
+##  Tech Stack
 
 | Layer | Tools |
 |:------|:------|
@@ -210,7 +210,7 @@ The project uses a single normalized table `dbo.VnExpress_Articles` (16 columns)
 
 ---
 
-## 📄 License
+##  License
 
 This project was developed as coursework for **ADY201m — Applied Data Science** at FPT University. It is shared for educational purposes.
 
